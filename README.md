@@ -4,10 +4,10 @@ Aplicação Windows Forms para gerir vários routers **MikroTik** a partir de um
 
 Trabalho Laboratorial nº 1 (TL1) da unidade curricular de **Laboratório de Tecnologias de Informação (LTI)**, Engenharia Informática, Politécnico de Leiria, 2025/26.
 
-| Autor | Número |
-| :--- | :--- |
-| Martim Ribeiro | 2231018 |
-| Fábio Nunes | 2231014 |
+| Autor | 
+| :--- | 
+| Martim Ribeiro | 
+| Fábio Nunes | 
 
 ---
 
